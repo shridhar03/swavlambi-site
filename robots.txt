@@ -1,0 +1,6 @@
+User-Agent: *
+Allow: /
+Disallow: /api/
+Disallow: /admin
+
+Sitemap: https://shridhar03.github.io/swavlambi-site/sitemap.xml
