@@ -1,4 +1,4 @@
-:HL["/swavlambi-site/_next/static/chunks/13pc9uwk2wz-j.css","style"]
+:HL["/swavlambi-site/_next/static/chunks/2t-5kr7_vho3c.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"oRx7b2V_IaHbJ_Hlf51pu","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"ZXTUUGVU275b1KsAMy74v","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
